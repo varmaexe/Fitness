@@ -1,124 +1,128 @@
-<!-- Generated: 2026-12-02 11:07 -->
+<!-- Generated: 2026-12-02 11:17 -->
 
 ## TL;DR
-Two exercises progressed (machine preacher +2 reps/set, OH extension all 12s). Straight Bar Pushdown (40kg×8×4 — 1,280kg of volume) was dropped with zero explanation; that's not a swap, it's a loss.
-1. Add Straight Bar Pushdown back: 40kg×8×4
-2. Incline curls right arm: 7.5kg strict, zero shoulder elevation, all 3 sets
-3. Log nutrition today — zero entries for the entire recomp
+
+Triceps improved on every exercise. Biceps underperformed; right arm shoulder elevation is now 3 sessions in with zero fix applied. **1)** Drop right arm incline curl to 7.5kg and fix scapular control before chasing reps. **2)** Restore the missing 3rd hammer curl set. **3)** Start logging nutrition — your protein data is 8 months stale.
 
 ---
 
 ## 1. Session Verdict
 
-Two genuine wins: Machine Preacher Tricep moved from 20kg×8→20kg×10 across all three sets, and Cable OH Extension cleaned up all three sets to ×12 (right arm). Everything else was flat or regressed. You pulled the Straight Bar Pushdown — 40kg×8×4, the heaviest compound tricep movement in your arsenal — and replaced it with Reverse Curls, which target brachioradialis, not triceps. Total session volume dropped 325kg from 11/22 and 9 days elapsed between arms sessions, both are flags.
+Triceps carried this session — clean +2 rep gains on the machine extension and pushdown. Volume jumped from 3,135kg to 4,410kg (+41%), mostly from tacking on a 4th reverse curl exercise. However, three bicep exercises either regressed or went sideways: preacher curl set 3 dropped to 10kg (retreat), hammer curls lost a full set, and the incline curl right arm is on its third consecutive session of documented shoulder elevation with no corrective action taken. The imbalance is widening, not closing.
 
 ---
 
 ## 2. Exercise-by-Exercise Review
 
-| Exercise | 2026-11-22 | 2026-12-01 | PO Status |
-|---|---|---|---|
-| Cable OH Triceps Ext (SA) | 15kg×12, ×12, ×10 — 34 reps | 15kg×12, ×12, ×12 (right); left set 3: ×10 | ✅ Right arm +2 reps on set 3 |
-| Machine Preacher Tricep | 20kg×8×3 — 24 reps | 20kg×10×3 — 30 reps | ✅ +2 reps/set across all three |
-| Straight Bar Tricep Pushdown | 40kg×8×4 — 128 reps, 1,280kg | **Not performed** | ❌ Dropped entirely, no substitute |
-| DB Preacher Curl (SA) | 12.5×10, 12.5×10, 12.5×6 | 12.5×10, 12.5×10, **10×10** | ⚠️ Set 3: weight regressed 12.5→10kg; volume rose 75→100kg. Mixed. |
-| Seated Incline DB Curl | 10kg×6×3 (right: 5 reps) | 10kg×6×3 (right: 7.5kg, failed rep 6) | ❌ No change. Same right arm failure point for two sessions running |
-| Standing DB Hammer Curls | 15kg×8×3 (right: 12.5kg sets 2–3) | 15kg×8×2 (right: 12.5kg both) | ❌ Lost one set, −120kg volume |
-| Reverse Curl Straight Bar Cable | Not in 11/22 | 30kg×10, ×8, ×8, ×4 | New vs 11/22. vs 11/11 (3 sets): added a 4th set that collapsed to 4 reps |
+| Exercise | 2026-11-22 | 2026-12-01 | PO Status | Comment |
+|---|---|---|---|---|
+| Cable OH Triceps Ext SA | 15kg×12/12/10 | 15kg×12/12/12 | ✅ | Right arm got all 12 on set 3. Left arm still stopped at 10 on set 3. Right side pulled this forward. |
+| Machine Tricep Extension | 20kg×8/8/8 (baseline) | 20kg×10/10/10 | ✅ | +2 reps per set across the board. Ready for 22.5kg. |
+| Straight Bar Pushdown | 40kg×8/8/8/8 | 40kg×10/10/10/10 | ✅ | Best lift of the session. +2 reps per set across all 4 sets. Bump weight next session. |
+| DB Preacher Curl One Arm | 12.5kg×10/10/6 | 12.5kg×10/10 → **10kg×10** | ⚠️ | Dropped 2.5kg on set 3 instead of pushing 12.5kg past 6. Volume up (75kg→100kg per set) but intensity regressed. Take more rest and stay at 12.5kg. |
+| Seated Incline DB Curl | 10kg×6/6/6 (5 on right sets 2-3) | 10kg×6/6 → 7.5kg×5 right | ❌ | Third consecutive session with right shoulder elevation. Right arm actually got *worse* today — 7.5kg and still failed at rep 5. The shoulder is not adapting; this needs an active fix, not more reps. |
+| Standing DB Hammer Curls | 15kg×8/8/8 (right 12.5) | 15kg×8/8 (right 12.5) | ❌ | Lost a full set — 3→2. Volume regression. No explanation in the log. |
+| Reverse Curl Cable | 30kg×10/8/8 (from 2026-11-11) | 30kg×10/8/8/**4** | ⚠️ | Added a 4th set that collapsed to 4 reps. Junk volume at that point. Keep at 3 sets. |
 
 ---
 
 ## 3. Exercise Selection Review
 
-| Issue | Detail |
-|---|---|
-| ❌ Straight Bar Pushdown removed | Your only lateral/medial head compound tricep movement. 40kg×8×4 was 1,280kg of volume. Reverse Curls do not cover triceps — this is a net subtraction, not a swap. |
-| ⚠️ Two tricep isolations, no compound | Cable OH Extension (long head) + Machine Preacher Extension (medial/all heads) = both isolation. No heavy push compound. The pushdown anchors the program. |
-| ⚠️ Reverse Curl placed after full bicep block | Brachioradialis is already pre-fatigued from hammer curls by the time you hit reverse curls. The 4th set at 30kg×4 confirms you were cooked. |
-| ⚠️ Bayesian Curls absent for second straight session | Last logged 2026-11-11 at 15kg×8×3. Best peak-contraction, long-head bicep movement you have. No documentation for why it's out. It should be rotating in. |
-| ✅ Bicep selection is sound | Preacher Curl (peak, full supination) + Incline DB Curl (long head stretch) + Hammer Curl (brachialis/brachioradialis) = three distinct movement patterns. |
-| ✅ Exercise order | Triceps → Biceps → Reverse Curl. Antagonist pairing, compound before isolation. Fine. |
-| ⚠️ 9-day gap since last arms session | 11/22 → 12/01 = 9 days. Phase B' rule: no gaps >7 days between same-type sessions. The previous gap (11/11→11/22) was 11 days. This is a recurring pattern, not a one-off. |
+| Exercise | Primary Target | Order Issue | Redundancy Flag | Volume Note |
+|---|---|---|---|---|
+| Cable OH Triceps Ext SA | Tricep long head (stretch) | ✅ Correct first | — | — |
+| Machine Tricep Extension | Tricep lateral/medial | ✅ Fine | ⚠️ Both this and pushdown are elbow extension with arms adducted. Both hit the lateral head primarily. | — |
+| Straight Bar Pushdown | Tricep lateral head | ✅ Fine | ⚠️ See above | — |
+| DB Preacher Curl | Bicep short head / peak | ✅ Fine | — | — |
+| Seated Incline DB Curl | Bicep long head | ✅ Fine | — | — |
+| DB Hammer Curls | Brachialis, brachioradialis | ✅ Fine | ⚠️ Brachialis overlaps significantly with reverse curl | — |
+| Reverse Curl Cable | Brachioradialis, brachialis | ✅ Fine | ⚠️ See above | — |
+
+**Redundancy:** Machine Tricep Extension and Straight Bar Pushdown are functionally similar — both are arms-at-sides elbow extension. Consider swapping the machine for a **rope pushdown** (pronated split-grip activates lateral head differently) or **overhead cable tricep extension bilateral** (more long head). The hammer curl + reverse curl pairing is also overlapping; both hit brachialis and brachioradialis. Reverse curls are more specific to brachioradialis and forearm extensors — keep them, but consider cutting hammer curls to 2 sets to free up recovery capacity.
+
+**Volume flag:** 22 sets for a single arms session is aggressive for a recomp phase. 16–18 sets is typically the ceiling for optimal recovery at maintenance calories. The last exercises (reverse curl set 4, hammer curl truncation) already show fatigue-driven breakdown.
 
 ---
 
 ## 4. Form Notes
 
-**Cable OH Triceps Extension — "Left arm only 10 reps on set 3, 9th and 10th reps were tough"**
-Normal. The overhead position puts the long head under maximum stretch and it fatigues faster than any other position. 10 on the left in a 3rd set is not alarming. The right arm hitting 12 clean is the signal. Next session: start each set with the left arm — if you always go right first, the left is always doing its reps pre-fatigued from watching. Flip the order.
+**Cable OH Triceps Extension SA — "9th and 10th rep was firesome, left arm only 10 reps":**
+Left arm fatigue on the 3rd set long head work is expected and acceptable. The right arm completing 12 is good. The asymmetry (right stronger on triceps, left stronger on biceps) is worth tracking — it may reflect dominant-arm mechanics and grip strength differences rather than a structural issue.
 
-**Seated Incline DB Curl — "Right hand 7.5kg, stopped at 5th rep, 6th stuck in mid, shoulder elevating"**
-This is the second consecutive session with the same failure pattern at the same point. Shoulder elevation = your anterior deltoid recruiting to rescue a rep your right bicep can't complete alone. This is a genuine imbalance, not a form quirk. Directive: right arm stays at 7.5kg until you can hit 3×8 with the shoulder fully depressed and pinned against the pad throughout. Do not follow the left arm upward in weight until the right catches up. Consider adding one additional unilateral set for the right arm only at the end of the curl block as a correction drill.
+**Dumbbell Preacher Curl One Arm — dropped to 10kg on set 3:**
+Don't drop weight to chase round reps. Set 3 at 12.5kg hit 6 reps last session — that's your starting point to beat, not a reason to retreat to 10kg. Take 3 minutes of rest between sets and stay at 12.5kg. Chasing 7+ reps at the same weight is the correct next step.
 
-**Standing DB Hammer Curls — Right 12.5kg while left is 15kg**
-This isn't just the incline curl. The right/left differential shows up in every unilateral movement — hammer curls, incline curls, Bayesian curls in prior sessions. This is a consistent strength imbalance. Lead with the right arm in every alternating rep so it's never pre-fatigued by the left. That alone will help close the gap over time.
+**Seated Incline Dumbbell Curl — right hand 7.5kg, shoulder elevating, stopped at 5th rep:**
+This is now documented in sessions 2026-11-11, 2026-11-22, and 2026-12-01. Three sessions, same failure pattern, no correction. The right shoulder elevation tells you one thing: the right bicep long head is insufficient at this load and your upper trap is compensating. The fix isn't dropping weight — you've already done that (10kg → 7.5kg) and it still happens. The fix is **scapular control.** Before every rep, consciously pack the shoulder blade down and back. If you feel the shoulder creeping up at rep 4, stop at rep 3. You need to build the movement pattern before you build the load. If the problem persists next session at 7.5kg, drop to 5kg right arm and rebuild from there.
 
-**DB Preacher Curl Set 3 — 10kg×10 instead of 12.5kg×6**
-You made the right call dropping weight to maintain rep quality. Volume went up: 12.5×6=75kg → 10×10=100kg. Next session, bridge back: target 12.5×8 on set 3. That closes the gap to your top two sets without the weight regression.
+**Standing DB Hammer Curls — right 12.5 while left is 15:**
+Consistent across sessions 2026-11-11, 2026-11-22, and 2026-12-01. Right arm is running 2.5kg lighter across all curl patterns. This is likely a combination of right shoulder instability carrying over from the incline curl and genuine left-dominant strength bias. Unilateral work is the right call — keep them separate. But also: fix the shoulder elevation on incline curls first, as it's upstream of this.
 
-**Reverse Curl — 4th set at 30kg×4**
-You were done after set 3. Three sets of 30kg×10, ×8, ×8 is 26 clean reps. The 4th set added 4 junk reps under fatigue. Drop it. When you can hold 10, 10, 10 on three sets, then move to 32.5kg.
+**Reverse Curl — 4 reps on set 4:**
+4 reps after 3 clean sets means you hit your capacity at 3 sets. Drop the 4th entirely next session — it contributed 120kg to total volume and cost more in cumulative fatigue than it's worth.
 
 ---
 
 ## 5. Recovery Cross-Reference
 
-Sleep 2026-12-01: **8h30m duration | Physical: 0% | Mental: 0% | Deep: 0m | REM: 0m**
+Sleep duration on 2026-12-01: **8h30m** — that's solid. However, all three tracked dates show Physical: 0%, Mental: 0%, Deep: 0m, REM: 0m. That's physiologically impossible (you can't have zero REM in 8.5 hours of sleep) — your tracker either wasn't worn or the app failed to sync. These aren't real recovery scores, they're missing data.
 
-The all-zero scores with zero deep and REM time alongside 8.5 hours of duration is a tracker artifact — your watch wasn't worn properly or failed to record sleep stages. Those aren't real 0% scores; the data is simply missing. The 8.5-hour duration alone suggests adequate recovery going into this session, and the performance results (two exercises progressed, no major drops) are consistent with a well-recovered state.
+What can be inferred: 8h30m sleep the night before training is a good input. The 2026-11-22 session ran on 4h30m sleep — that partially explains why set 3 of several exercises fell off on that date. Today's performance being consistently better across tricep work is consistent with the better sleep.
 
-**Fix the tracker.** When performance does drop and you need to know why, having 0% physical recovery data is useless for diagnosis. Put the watch on before you sleep.
+**Without real recovery scores, I can't cross-reference HRV or deep sleep against today's performance.** Fix your tracker sync before next session — this data point matters for understanding why some sessions feel worse than the numbers suggest.
 
 ---
 
 ## 6. Nutrition Cross-Reference
 
-The nutrition log shows entries dated **2026-04-17 through 2026-04-19, all zeroed out.** That is 7+ months outdated. There is no nutritional data for any day in the current recomp phase, which started 2026-11-22.
+**The nutrition log is showing data from 2026-04-17 to 2026-04-19 — all zeros. That's 8 months stale.**
 
-This directly violates Phase B' Rule #4: *"Log nutrition daily — even rough."*
+There is zero nutrition data for November or December 2026. This is a critical gap. The recomp phase lives or dies on hitting 175g protein/day at ~2550 kcal. Without that data:
 
-The recomp is not forgiving on this. At maintenance, every protein miss is uncompensated — there's no surplus to absorb it. The 175g/day protein floor is the primary lever for retaining and rebuilding muscle without a caloric surplus. A typical 79.9kg male eating without tracking ends up around 100–130g/day. That's a 45–75g daily shortfall that will blunt your muscle regain directly. You can't assess whether the recomp is working without at least rough tracking.
+- I cannot verify protein floor compliance.
+- I cannot explain why set 3 of preacher curls dropped weight (was it under-eating the night before?).
+- I cannot flag whether you're under or over maintenance.
 
-**Start today.** Rough estimates in Cronometer or MyFitnessPal take 5 minutes. You don't need precision — you need a daily number.
+The phase rules explicitly state: *"Log nutrition daily — even rough. At maintenance there's no surplus to cover a protein miss."* You're 10 days into the recomp phase with no log. This isn't a minor inconvenience — it's the primary lever for the entire phase.
 
 ---
 
 ## 7. Weight Trend
 
-| Date | Weight | Note |
-|---|---|---|
-| 2026-11-12 | 79.9kg | — |
-| 2026-11-13 | 79.0kg | — |
-| 2026-11-21 | 80.0kg | — |
-| 2026-11-22 | 81.0kg | Likely food/water bloat — single spike |
-| 2026-11-26 | 79.0kg | — |
-| 2026-11-30 | 80.01kg | — |
-| 2026-12-01 | 79.9kg | — |
+| Date | Weight |
+|---|---|
+| 2026-11-12 | 79.9kg |
+| 2026-11-13 | 79.0kg |
+| 2026-11-21 | 80.0kg |
+| 2026-11-22 | 81.0kg |
+| 2026-11-26 | 79.0kg |
+| 2026-11-30 | 80.01kg |
+| 2026-12-01 | 79.9kg |
 
-**Current week average (Nov 30 + Dec 1):** ~79.96kg — within ±0.5kg of 79.9kg. ✅
-**Prior week average (Nov 21, 22, 26):** 80.0kg — within ±0.5kg of 79.9kg. ✅
-**No drift flag.** No directional trend over 2+ weeks. Weight is stable.
+**Target range:** 79.4–80.4kg (79.9 ± 0.5kg).
 
-The 81.0kg on Nov 22 is a single-day spike consistent with a heavy eating day or water retention, not a trend. Weekly averages are what matter here, and both are on target.
+Available 7-day average (Nov 26–Dec 1, 3 data points): **(79.0 + 80.01 + 79.9) ÷ 3 = 79.64kg** — within range. ✅
 
-The concern: weight stability without nutrition tracking means you have no idea *why* it's stable. That matters if the weight starts drifting — you won't have the data to diagnose it.
+However: 2026-11-22 sat at 81.0kg (+1.1kg above target), which was outside the phase boundary. It has since corrected down. The issue isn't the current number — it's that **you're missing weigh-ins on Nov 23, 24, 25, 27, 28, 29**. Six missing days out of 10. Weekly averages computed from 2–3 data points are statistically unreliable. Weigh every morning after the toilet, before food. It takes 20 seconds and it's the only way to tell if the recomp is tracking.
+
+No trend flag for now, but the logging gap makes it impossible to be confident.
 
 ---
 
-## 8. Next Session Plan — Arms
+## 8. Next Session Plan (Arms)
 
-| Exercise | Sets × Reps | Weight | Notes |
+| Exercise | Sets×Reps | Weight | Notes |
 |---|---|---|---|
-| Cable OH Triceps Extension (SA) | 3×12 | 15kg | Start with **left arm first** each set to prevent pre-fatigue asymmetry |
-| Straight Bar Tricep Pushdown | 4×8 | 40kg | Put it back. Full lockout at bottom, elbows tucked, no body swing |
-| Machine Preacher Tricep Extension | 3×10 | 20kg | Maintained. If all 10s feel controlled, attempt 22.5kg on set 1 only |
-| DB Preacher Curl (SA) | 3×10 | 12.5kg | Set 3 target: 12.5×8 (bridge from last session's 12.5×6). Progress from there |
-| Seated Incline DB Curl | 3×6 | Left: 10kg / Right: 7.5kg | Right arm: shoulder pinned to pad, zero elevation, all 3 sets. No weight increase for right until 3×8 clean |
-| Standing DB Hammer Curls | 3×8 | Left: 15kg / Right: 12.5kg | Restore the 3rd set. Lead every alternating rep with the right arm |
-| Reverse Curl (Straight Bar Cable) | 3×10 | 30kg | Drop the 4th set. 3 clean sets only. Progress to 32.5kg when you hit 10, 10, 10 |
+| Cable OH Triceps Ext Single Arm | 3×12 | 15kg | Left arm: aim for 12 all sets. Right arm: 12 all sets. If left fails set 3, acceptable — that's the ceiling. |
+| Machine Tricep Extension | 3×10 | **22.5kg** | Earned the bump — 3×10 at 20kg. If 22.5 unavailable, stay 20kg and go to 12 reps. |
+| Straight Bar Tricep Pushdown | 4×10 | **42.5kg** | If 42.5kg unavailable on cable, do 40kg×12 per set instead. |
+| DB Preacher Curl One Arm | 3×10 | 12.5kg | **Do not drop weight on set 3.** Take 3 min rest. Push set 3 from 6 → 7+ reps at 12.5kg. |
+| Seated Incline DB Curl | 3×6 | Left: 10kg / Right: **7.5kg** | Right arm stays at 7.5kg. Pack scapula down before every rep. Stop the rep the moment the shoulder creeps up — do not push through it. |
+| Standing DB Hammer Curls | **3×8** | Left: 15kg / Right: 12.5kg | Restore the 3rd set. No skipping it. |
+| Reverse Curl Cable | **3×10** | 30kg | 3 sets only. Drop the 4th. Finish cleanly. |
 
 ---
 
 ## 9. This Week's Priority
 
-Put the Straight Bar Tricep Pushdown back at 40kg×8×4 — dropping your only heavy compound tricep movement with no documented reason cost you 1,280kg of tricep volume and there is no isolation exercise that covers what it does.
+**Start logging nutrition today** — protein and total calories, even rough estimates — because you're running a recomp phase with zero nutritional data and no way to know if you're hitting the 175g protein floor that the entire phase depends on.
